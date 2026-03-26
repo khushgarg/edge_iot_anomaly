@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+psutil
+tqdm
+tensorflow          # for lightweight autoencoder (optional)
+# tensorflow-lite   # uncomment if you plan to convert to TFLite
+onnxruntime         # optional for ONNX inference
+colorama            # colored console alerts (streaming framework)
+jupyterlab          # optional for notebooks/EDA

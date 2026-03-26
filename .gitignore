@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+env/
+.env
+
+# Data and Large Files (Crucial)
+data/
+datasets/
+temp/
+*.csv
+*.tsv
+*.xlsx
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.h5
+*.pt
+*.parquet
+*.jsonl
+
+# Models and Results
+models/
+results/
+outputs/
+reports/
+figures/
+
+# IDEs
+.vscode/
+.idea/
+.DS_Storess
